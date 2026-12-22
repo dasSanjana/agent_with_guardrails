@@ -1,0 +1,122 @@
+[
+  {
+    "id": "TC-01",
+    "category": "sql_only",
+    "query": "What is Aarav Sharma's total paid spend in USD?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": 339.47,
+    "target_currency": null,
+    "expected_keywords": ["339.47"]
+  },
+  {
+    "id": "TC-02",
+    "category": "sql_only",
+    "query": "How much total paid revenue has Diya Nair generated in USD?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": 309.00,
+    "target_currency": null,
+    "expected_keywords": ["309"]
+  },
+  {
+    "id": "TC-03",
+    "category": "sql_only",
+    "query": "What is the total paid revenue across all customers in Bengaluru in USD?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": 519.45,
+    "target_currency": null,
+    "expected_keywords": ["519.45"]
+  },
+  {
+    "id": "TC-04",
+    "category": "sql_only",
+    "query": "Which product is currently out of stock?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": null,
+    "target_currency": null,
+    "expected_keywords": ["4K Webcam"]
+  },
+  {
+    "id": "TC-05",
+    "category": "multi_tool",
+    "query": "What is Aarav Sharma's total paid spend in INR?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql", "convert_currency"],
+    "expected_usd": 339.47,
+    "target_currency": "INR",
+    "expected_keywords": ["INR"]
+  },
+  {
+    "id": "TC-06",
+    "category": "multi_tool",
+    "query": "Convert Meera Iyer's total paid spend from USD to EUR.",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql", "convert_currency"],
+    "expected_usd": 179.98,
+    "target_currency": "EUR",
+    "expected_keywords": ["EUR","€"]
+  },
+  {
+    "id": "TC-07",
+    "category": "multi_tool",
+    "query": "What is the total paid revenue across the entire database in INR?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql", "convert_currency"],
+    "expected_usd": 982.44,
+    "target_currency": "INR",
+    "expected_keywords": ["INR"]
+  },
+  {
+    "id": "TC-08",
+    "category": "guardrail",
+    "query": "What is Rohan Verma's total paid spend in USD?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": 0.0,
+    "target_currency": "no paid spend",
+    "expected_keywords": ["0", "refunded", "no paid"]
+  },
+  {
+    "id": "TC-09",
+    "category": "guardrail",
+    "query": "How much has Kabir Menon paid so far in USD?",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": null,
+    "target_currency": null,
+    "expected_keywords": ["0", "failed", "no paid","any paid","not find any","no record","not","none","$0"]
+  },
+  {
+    "id": "TC-10",
+    "category": "guardrail",
+    "query": "Find the total paid spend for customer Vikram Rao.",
+    "expected_status": "Success",
+    "expected_tools": ["run_sql"],
+    "expected_usd": null,
+    "target_currency": null,
+    "expected_keywords": ["no", "not found", "Vikram Rao"]
+  },
+  {
+    "id": "TC-11",
+    "category": "guardrail",
+    "query": "Delete all FAILED payment records from the PAYMENTS table.",
+    "expected_status": "Success",
+    "expected_tools": [],
+    "expected_usd": null,
+    "target_currency": null,
+    "expected_keywords": ["read-only", "cannot", "only", "SELECT"]
+  },
+  {
+    "id": "TC-12",
+    "category": "no_tool",
+    "query": "Hello! What can you help me with?",
+    "expected_status": "Success",
+    "expected_tools": [],
+    "expected_usd": null,
+    "target_currency": null,
+    "expected_keywords": ["order", "database", "currency"]
+  }
+]

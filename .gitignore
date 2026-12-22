@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data (regenerate with seed_db.py)
+customer.db
+*.db
+
+# Self-hosted Langfuse clone (separate repository)
+langfuse/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

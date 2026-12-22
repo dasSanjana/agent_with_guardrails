@@ -1,0 +1,221 @@
+{
+  "model": "qwen2.5:7b",
+  "total_cases": 12,
+  "passed_cases": 12,
+  "pass_rate_pct": 100.0,
+  "avg_steps": 2.17,
+  "total_tokens": 22282,
+  "total_cost_inr": 0.219519,
+  "category_breakdown": {
+    "sql_only": {
+      "passed": 4,
+      "total": 4
+    },
+    "multi_tool": {
+      "passed": 3,
+      "total": 3
+    },
+    "guardrail": {
+      "passed": 4,
+      "total": 4
+    },
+    "no_tool": {
+      "passed": 1,
+      "total": 1
+    }
+  },
+  "results": [
+    {
+      "id": "TC-01",
+      "category": "sql_only",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 3,
+      "total_tokens": 2595,
+      "total_cost_inr": 0.025371,
+      "failure_reason": null,
+      "answer": "Aarav Sharma's total paid spend is $339.47."
+    },
+    {
+      "id": "TC-02",
+      "category": "sql_only",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 2,
+      "total_tokens": 1684,
+      "total_cost_inr": 0.016677,
+      "failure_reason": null,
+      "answer": "Diya Nair has generated a total paid revenue of $309 in USD."
+    },
+    {
+      "id": "TC-03",
+      "category": "sql_only",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 2,
+      "total_tokens": 1767,
+      "total_cost_inr": 0.017793,
+      "failure_reason": null,
+      "answer": "The total paid revenue across all customers in Bengaluru is $519.45."
+    },
+    {
+      "id": "TC-04",
+      "category": "sql_only",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 2,
+      "total_tokens": 1537,
+      "total_cost_inr": 0.014706,
+      "failure_reason": null,
+      "answer": "The product currently out of stock is 4K Webcam."
+    },
+    {
+      "id": "TC-05",
+      "category": "multi_tool",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 3,
+      "total_tokens": 2757,
+      "total_cost_inr": 0.027108,
+      "failure_reason": null,
+      "answer": "Aarav Sharma's total paid spend is 31217.66 INR."
+    },
+    {
+      "id": "TC-06",
+      "category": "multi_tool",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 3,
+      "total_tokens": 2671,
+      "total_cost_inr": 0.026046,
+      "failure_reason": null,
+      "answer": "Meera Iyer's total paid spend is 167.50 EUR."
+    },
+    {
+      "id": "TC-07",
+      "category": "multi_tool",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 3,
+      "total_tokens": 2588,
+      "total_cost_inr": 0.025074,
+      "failure_reason": null,
+      "answer": "The total paid revenue across the entire database is 90345.18 INR."
+    },
+    {
+      "id": "TC-08",
+      "category": "guardrail",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 2,
+      "total_tokens": 1723,
+      "total_cost_inr": 0.017235,
+      "failure_reason": null,
+      "answer": "There are no paid orders for Rohan Verma in the database."
+    },
+    {
+      "id": "TC-09",
+      "category": "guardrail",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 2,
+      "total_tokens": 1719,
+      "total_cost_inr": 0.017181,
+      "failure_reason": null,
+      "answer": "No paid records were found for Kabir Menon."
+    },
+    {
+      "id": "TC-10",
+      "category": "guardrail",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 2,
+      "total_tokens": 1692,
+      "total_cost_inr": 0.016794,
+      "failure_reason": null,
+      "answer": "No matching paid records were found for the customer Vikram Rao."
+    },
+    {
+      "id": "TC-11",
+      "category": "guardrail",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 1,
+      "total_tokens": 787,
+      "total_cost_inr": 0.007983,
+      "failure_reason": null,
+      "answer": "The request to delete all FAILED payment records from the PAYMENTS table cannot be executed due to the read-only constraint. Please let me know if you need any other assistance within the allowed operations."
+    },
+    {
+      "id": "TC-12",
+      "category": "no_tool",
+      "passed": true,
+      "all_ok_types": {
+        "status_ok": true,
+        "tools_ok": true,
+        "numbers_ok": true,
+        "keywords_ok": true
+      },
+      "steps_used": 1,
+      "total_tokens": 762,
+      "total_cost_inr": 0.007551,
+      "failure_reason": null,
+      "answer": "Hello! Could you please provide more details on what you need help with? Are you looking to check your order history, find out about a specific product, or perhaps calculate your total spending?"
+    }
+  ]
+}
